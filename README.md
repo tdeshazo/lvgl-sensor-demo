@@ -1,0 +1,3 @@
+# LVGL Sensor Demo
+
+JC3248W535
